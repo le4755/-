@@ -1,0 +1,150 @@
+/* 全局样式重置 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #0f1c3c;
+    color: #fff;
+    overflow: hidden;
+}
+
+/* 主标题样式 */
+.title {
+    height: 60px;
+    line-height: 60px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #fff;
+    background: linear-gradient(to right, #1a2980, #26d0ce);
+    margin-bottom: 10px;
+}
+
+/* 主容器布局 */
+/* .mainbox {
+    display: flex;
+    min-width: 1024px;
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 0.125rem 0.125rem 0;
+} */
+
+/* 左侧和右侧列样式 */
+/* .column-1 {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+} */
+
+/* 中间列样式 */
+/* .column-2 {
+    flex: 5;
+    margin: 0 0.125rem 0.1875rem;
+    display: flex;
+    flex-direction: column;
+} */
+/* 主容器布局 */
+.mainbox {
+    display: flex;
+    min-width: 1024px;
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 0.125rem 0.125rem 0;
+}
+
+/* 左侧列样式（两个图表） */
+.column-1 {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    margin-right: 0.125rem;
+    height: 600px;
+    width: 100px;
+}
+
+/* 右侧列样式（两个图表） */
+.column-2 {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 中间列样式（数字展示和地图） */
+.column-3 {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin: 0 0.125rem 0.1875rem;
+}
+
+
+/* 图表容器通用样式 */
+.charts {
+    height: calc(50% - 0.125rem);
+    background-color: rgba(25, 46, 93, 0.7);
+    border: 1px solid rgba(25, 186, 139, 0.17);
+    margin-bottom: 0.125rem;
+    padding: 0.125rem;
+    position: relative;
+}
+
+/* 地图容器特殊样式 */
+.map {
+    height: calc(100% - 120px);
+    background-color: rgba(25, 46, 93, 0.7);
+    border: 1px solid rgba(25, 186, 139, 0.17);
+    padding: 0.125rem;
+}
+
+/* 数字展示区域样式 */
+.number-title {
+    display: flex;
+    justify-content: space-between;
+    color: #a3c4f3;
+    font-size: 16px;
+    padding: 10px;
+}
+
+.number {
+    display: flex;
+    justify-content: space-between;
+    background: rgba(101, 132, 226, 0.1);
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.number div {
+    flex: 1;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffeb7b;
+}
+
+/* 响应式调整 */
+@media screen and (max-width: 1024px) {
+    html {
+        font-size: 12px !important;
+    }
+    
+    .mainbox {
+        width: 100%;
+        min-width: 100%;
+    }
+    .column-1, .column-2, .column-3 {
+        flex: 1;
+    }
+}
+
+/* 图表自适应调整 */
+.charts, .map {
+    transition: all 0.3s;
+}
+
+.charts:hover, .map:hover {
+    box-shadow: 0 0 10px rgba(0, 150, 255, 0.5);
+}

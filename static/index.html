@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="text/javascript" src="https://assets.pyecharts.org/assets/echarts.min.js"></script>
+    <!--<script type="text/javascript" src= "../static/js/echarts.min.js"></script>-->
+    <!-- <script type="text/javascript" src= "../static/js/jquery-3.7.1.min.js"></script> -->
+    <script type="text/javascript" src= "https://cdn.bootcdn.net/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script type="text/javascript" src= "../static/js/china.js"></script>
+    <script type="text/javascript" src="https://assets.pyecharts.org/assets/echarts-wordcloud.min.js"></script>
+    <link rel="stylesheet" href="../static/css/charts.css">
+</head>
+ 
+<body>
+    <div class="title">袋装螺蛳粉销量数据大屏</div>
+    <!-- <div class="mainbox">
+        <div class="column-1">
+            <div class="charts" id="bar"></div>
+            <div class="charts" id="line"></div>
+    </div>
+        <div class="column-2">
+             <div class="number-title">
+                <div>今日销量</div>
+                <div>累计销量</div>
+            </div>
+            <div class="number">
+                <div>10000</div>
+                <div>50000</div>
+             </div>
+        <div class="map" id="map"></div>
+        </div>
+        <div class="column-1">
+            <div id="pie" class="charts" ></div>
+            <div id="wordclod" class="charts"></div>
+         </div> -->
+         <div class="mainbox">
+    <!-- 左侧两个图表 -->
+    <div class="column-1">
+        <div class="charts" id="bar"></div>
+        <div class="charts" id="line"></div>
+    </div>
+    
+    <!-- 中间区域（数字展示和地图） -->
+    <div class="column-3">
+        <div class="number-title">
+            <div>今日销量</div>
+            <div>累计销量</div>
+        </div>
+        <div class="number">
+            <div>10000</div>
+            <div>50000</div>
+        </div>
+        <div class="map" id="map"></div>
+    </div>
+    
+    <!-- 右侧两个图表 -->
+    <div class="column-2">
+        <div class="charts" id="pie"></div>
+        <div class="charts" id="wordcloud"></div>
+    </div>
+</div>
+
+    </div>
+    <!--<div id="bar" style="width: 800px; height: 400px;"></div>
+    <div id="line" style="width: 800px; height: 400px;"></div>
+    <div id="map" style="width: 800px; height: 400px;"></div> -->
+    <script type="text/javascript" src= "../static/js/bar.js"></script>
+    <script type="text/javascript" src= "../static/js/line.js"></script>
+    <script type="text/javascript" src= "../static/js/map.js"></script>
+    <script type="text/javascript" src="../static/js/pie.js"></script>
+    <script text="text/javascript" src="../static/js/wordclod.js"></script>
+</body>
+</html>
